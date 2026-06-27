@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+code-explaner/adapters/
+code-explaner/adapters_v1/
+*.safetensors
+.DS_Store
+.claude/
